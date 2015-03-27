@@ -1,8 +1,8 @@
-# What's this project?
+## What's this project?
 
 This project is an implementation of some of the TessBaseAPI functions for use via command line. In contrary to the classical Tesseract packages it is able to stay active while processing several images and to receive them via the input stream. If you are planning on processing multiple images with tesseract, this project will perform the tesseract operations considerably faster.
 
-# Which operating systems are supported?
+## Which operating systems are supported?
 
 At the moment, the project has been tested for (32 and 64 bit):
 - Linux distributions (those have been tested):
@@ -11,6 +11,6 @@ At the moment, the project has been tested for (32 and 64 bit):
   * Fedora 
 - Microsoft Windows 
 
-# How do i get it?
+## How do i get it?
 
 You can use the source code and compile it yourself - ideally using the dependency build script provided - or download a precompiled version. The precompiled versions come with a "no guarantee it works"-warning since some dependencies to C-libraries remain.
