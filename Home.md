@@ -16,4 +16,4 @@ At the moment, the project has been tested for (32 and 64 bit if not otherwise s
 
 ## How do i get it?
 
-You can use the source code and compile it yourself - ideally using the dependency build script provided - or download a precompiled version. The precompiled versions come with a "no guarantee it works"-warning since some dependencies to C-libraries remain.
+You can use the source code and compile it yourself - ideally using the Makefiles and dependency build script provided - or download a precompiled version. The precompiled versions come with a "no guarantee it works"-warning since some dependencies to C-libraries remain.
