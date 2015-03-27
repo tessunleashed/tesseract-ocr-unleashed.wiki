@@ -7,7 +7,7 @@ This project is an implementation of some of the TessBaseAPI functions for use v
 "Supporting" each OS is impossible due to the little resources this project qets.
 The goal is to get the code running on as many systems as possible though!
 At the moment, the project has been tested for (32 and 64 bit if not otherwise stated):
-- Linux distributions (those have been tested):
+- Several Linux distributions including:
   * Debian
   * Ubuntu
   * Fedora 
