@@ -1,5 +1,5 @@
 ## Dependencies ##
-The binaries from the [download](Downloads.md) section have all dependencies statically linked in. If you intend on compiling yourself, read the [Dependencies](DocuDependencies.md) article.
+The binaries from the [download](Downloads.md) section have all dependencies statically linked in. If you intend on compiling yourself, read the [Dependencies](DocuDependencies) article.
 
 ## Program start ##
 
@@ -10,7 +10,7 @@ The single starting parameter available at the moment is "-silent" to start in s
 ./tesseract-ocr-unleashed -silent
 ```
 
-
+# TODO: Everything below here is work in progress #
 ## Control Functions ##
 | **Name** | **Description** |
 |:---------|:----------------|
