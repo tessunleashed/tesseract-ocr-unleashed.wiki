@@ -11,7 +11,7 @@ At the moment, the project has been tested for (32 and 64 bit if not otherwise s
   * Debian
   * Ubuntu
   * Fedora 
-- Microsoft Windows 7 & 8
+- Microsoft Windows 7 & 8 (with some limitations)
 - MacOS X (64 bit)
 
 ## How do i get it?
