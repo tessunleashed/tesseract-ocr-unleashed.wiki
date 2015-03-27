@@ -1,5 +1,5 @@
 ## Dependencies ##
-The binaries from the [download](Downloads.md) section have all dependencies statically linked in. If you intend on compiling yourself, read the [Dependencies](DocuDependencies) article.
+The binaries from the [download](Downloads) section have all dependencies statically linked in. If you intend on compiling yourself, read the [Dependencies](DocuDependencies) article.
 
 ## Program start ##
 
