@@ -4,12 +4,15 @@ This project is an implementation of some of the TessBaseAPI functions for use v
 
 ## Which operating systems are supported?
 
-At the moment, the project has been tested for (32 and 64 bit):
+"Supporting" each OS is impossible due to the little resources this project qets.
+The goal is to get the code running on as many systems as possible though!
+At the moment, the project has been tested for (32 and 64 bit if not otherwise stated):
 - Linux distributions (those have been tested):
   * Debian
   * Ubuntu
   * Fedora 
-- Microsoft Windows 
+- Microsoft Windows
+- MacOS X (64 bit)
 
 ## How do i get it?
 
