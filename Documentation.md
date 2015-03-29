@@ -31,6 +31,8 @@ Functions available before (and after) Tesseract initalization.
 | [setoutputname](Tesseract Command setOutputName) | Set name of output file. For training purposes. |
 | [version](Tesseract Command Version) | Print version information. |
 
+# TODO: from here on #
+
 ### Init ###
 Initialization functions.
 
