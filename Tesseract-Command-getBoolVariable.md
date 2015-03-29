@@ -3,7 +3,7 @@
 Trys to get the value of the variable specified in varname.
 If the call fails, throws ErrorTesseractCallFailed.
 
-If you are not sure about the variable data type use [getvariableasstring](DCTgetvariableasstring.md).
+If you are not sure about the variable data type use [getvariableasstring](Tesseract Command getVariableAsString).
 
 ## Synopsis ##
 
