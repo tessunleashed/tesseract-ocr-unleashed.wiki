@@ -1,6 +1,19 @@
 ## What's this project? ##
 
-This project is an implementation of some of the TessBaseAPI functions for use via command line. In contrary to the classical Tesseract packages it is able to stay active while processing several images and to receive them via the input stream. If you are planning on processing multiple images with tesseract, this project will perform the tesseract operations considerably faster.
+This Project is an expansion of Tesseract-OCR.
+Please have a look at http://code.google.com/p/tesseract-ocr/ for more information about the Tesseract-OCR project.
+Tesseract-OCR-unleashed is a command-line interface implementation.
+It unveils the API functions which are usually only available for C++ programmers and offers a command line interface to use most of them.
+
+The target use of this project is to communicate with the input- and output-streams directly with another program, but the use in standard shells is also supported for most functions.
+
+It is possible to directly write image byte data to the input stream and thus avoid any harddrive accesses.
+
+In contrary to the usual Tesseract-OCR packages, you can load the language data first and then recognize several images without further overhead.
+
+Due to the desired high portability, the provided compiled executables already have all dependencies statically linked in.
+
+If you are planning on processing multiple images with tesseract, this project will perform the tesseract operations considerably faster.
 
 ## Which operating systems are supported? ##
 
