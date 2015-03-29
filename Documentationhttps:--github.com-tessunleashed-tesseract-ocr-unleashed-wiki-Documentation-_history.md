@@ -10,7 +10,6 @@ The single starting parameter available at the moment is "-silent" to start in s
 ./tesseract-ocr-unleashed -silent
 ```
 
-# TODO: Everything below here is work in progress #
 ## Control Functions ##
 | **Name** | **Description** |
 |:---------|:----------------|
@@ -24,6 +23,7 @@ These functions are roughly the same as those provided by the TessBaseAPI.
 
 ### Pre-Init ###
 Functions available before (and after) Tesseract initalization.
+
 | **Name** | **Description** |
 |:---------|:----------------|
 | [setinputname](DCTsetinputname.md) | Set name of input file. For training purposes. |
@@ -32,6 +32,7 @@ Functions available before (and after) Tesseract initalization.
 
 ### Init ###
 Initialization functions.
+
 | **Name** | **Description** |
 |:---------|:----------------|
 | [init](DCTinit.md) | Start tesseract. |
@@ -40,6 +41,7 @@ Initialization functions.
 
 ## Post-Init ##
 Functions available only after Tesseract initalization.
+
 | **Name** | **Description** |
 |:---------|:----------------|
 | [adapttowordstr](DCTadapttowordstr.md) | Applies the given word to the adaptive classifier if possible. |
