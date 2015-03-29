@@ -1,5 +1,3 @@
-## Control Commands ##
-
 Commands used to control tesseract-ocr-unleashed, mainly to set some pre-init variables and to exit the program.
 
 ## Control Command List ##
