@@ -1,9 +1,5 @@
-**[Home](Home)**
-
-**[Documentation](Documentation)**
-* [Dependencies](DocuDependencies)
-* 
-* 
-* 
-
-**[Downloads](Downloads)**
+* **[Home](Home)**
+* **[Documentation](Documentation)**
+  * [Dependencies](DocuDependencies)
+  * 
+* **[Downloads](Downloads)**
