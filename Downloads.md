@@ -9,3 +9,7 @@
   * MS Windows (7 and higher)
 
 As soon as any is finished, it will be included in a separate branch.
+
+## Planned for later ##
+  * Project Folders (Eclipse, VisualStudio, XCode)
+  * Offline documentation
