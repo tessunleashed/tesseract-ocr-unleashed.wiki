@@ -21,5 +21,8 @@ setrectangle [left] [top] [width] [height]
 
 None
 
-### Standard error channel ###ErrorNotInitialized
-ErrorWrongArgumentsNumber```
+### Standard error channel ###
+```
+ErrorNotInitialized
+ErrorWrongArgumentsNumber
+```
