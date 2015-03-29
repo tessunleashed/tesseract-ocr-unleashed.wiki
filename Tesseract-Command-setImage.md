@@ -1,6 +1,6 @@
 ## Description ##
 
-IMPORTANT NOTE: This function currently only works on Linux systems because leptonica uses fmemopen() to access the files in memory and Windows does not offer that function.
+**IMPORTANT NOTE: This function currently only works on Linux systems because leptonica uses fmemopen() to access the files in memory and Windows does not offer that function.**
 
 Provide an image for Tesseract to recognize.
 SetImage clears all recognition results, and sets the rectangle to the full image, so it may be followed immediately by a GetUTF8Text, and it will automatically perform recognition.
