@@ -1,6 +1,6 @@
 ## Description ##
 
-Init only the lang model component of Tesseract. The only functions that work after this init are [SetVariable](DCTsetvariable.md) and [IsValidWord](DCTisvaldiword.md).
+Init only the lang model component of Tesseract. The only functions that work after this init are [SetVariable](Tesseract Command setVariable) and [IsValidWord](Tesseract Command isValidWord).
 
 ## Synopsis ##
 
