@@ -23,39 +23,39 @@ Functions available only after Tesseract initalization.
 
 | **Name** | **Description** |
 |:---------|:----------------|
-| [adapttowordstr](DCTadapttowordstr.md) | Applies the given word to the adaptive classifier if possible. |
-| [allwordconfidences](DCTallwordconfidences.md) | Returns all word confidences (between 0 and 100) in an array, terminated by -1. |
-| [clear](DCTclear.md) | Free up recognition results and any stored image data. |
-| [clearadaptiveclassifier](DCTclearadaptiveclassifier.md) | Call between pages or documents etc to free up memory and forget adaptive data. |
-| [end](DCTend.md) | Close down tesseract and free up all memory. |
-| [getboolvariable](DCTgetboolvariable.md) | Get variable. |
-| [getdoublevariable](DCTgetdoublevariable.md) | Get variable. |
-| [getintvariable](DCTgetintvariable.md) | Get variable. |
-| [getstringvariable](DCTgetstringvariable.md) | Get variable. |
-| [getoemstring](DCTgetoemstring.md) | Get last OCR Engine Mode requested. |
-| [gettextdirection](DCTgettextdirection.md) | Get text offset and slope. |
-| [getunichar](DCTgetunichar.md) | Get string form of the specified unichar. |
-| [getvariableasstring](DCTgetvariableasstring.md) | Get value of named variable as a string, if it exists. |
-| [getinitlanguagesasstring](DCTgetinitlanguagesasstring.md) | Returns the languages string used in the last valid initialization. |
-| [getloadedlanguagesasvector](DCTgetloadedlanguagesasvector.md) | Returns the loaded languages. |
-| [getavailablelanguagesasvector](DCTgetavailablelanguagesasvector.md) | Returns the available languages. |
-| [getutf8text](DCTgetutf8text.md) | Returns recognized text as UTF8. |
-| [gethocrtext](DCTgethocrtext.md) | Returns recognized text as HOCR. |
-| [getboxtext](DCTgetboxtext.md) | Returns recognized text as Boxtext. |
-| [getunlvtext](DCTgetunlvtext.md) | Returns recognized text as UNLV. |
-| [getpagesegmode](DCTgetpagesegmode.md) | Return the current page segmentation mode. |
-| [isvalidword](DCTisvalidword.md) | Check whether a word is valid according to Tesseract's language model. |
-| [meantextconf](DCTmeantextconf.md) | Returns the (average) confidence value between 0 and 100. |
-| [numdawgs](DCTnumdawgs.md) | Return the number of dawgs loaded. |
-| [printvariables](DCTprintvariables.md) | Print Tesseract parameters to the given file. |
-| [processpages](DCTprocesspages.md) | Recognizes all the pages in the named file. |
-| [readconfigfile](DCTreadconfigfile.md) | Read a "config" file containing a set of param, value pairs. |
-| [readdebugconfigfile](DCTreaddebugconfigfile.md) | Same as above, but only set debug params from the given config file. |
-| [setpagesegmode](DCTsetpagesegmode.md) | Set the current page segmentation mode. |
-| [setimage](DCTsetimage.md) | Provide an image for Tesseract to recognize. |
-| [set\_min\_orientation\_margin](DCTset_min_orientation_margin.md) | Set the minimum orientation margin. |
-| [setvariable](DCTsetvariable.md) | Set the value of an internal parameter. |
-| [setdebugvariable](DCTsetdebugvariable.md) | Set the value of an internal debug parameter. |
-| [setsourceresolution](DCTsetsourceresolution.md) | Set the resolution of the source image. |
-| [setrectangle](DCTsetrectangle.md) | Restrict recognition to a sub-rectangle of the image. |
-| [tesseractrect](DCTtesseractrect.md) | Recognize a rectangle from an image. |
+| [adapttowordstr](Tesseract Command adaptToWordStr) | Applies the given word to the adaptive classifier if possible. |
+| [allwordconfidences](Tesseract Command allWordConfidences) | Returns all word confidences (between 0 and 100) in an array, terminated by -1. |
+| [clear](Tesseract Command clear) | Free up recognition results and any stored image data. |
+| [clearadaptiveclassifier](Tesseract Command clearAdaptiveClassifier) | Call between pages or documents etc to free up memory and forget adaptive data. |
+| [end](Tesseract Command end) | Close down tesseract and free up all memory. |
+| [getboolvariable](Tesseract Command getBoolVariable) | Get variable. |
+| [getdoublevariable](Tesseract Command getDoubleVariable) | Get variable. |
+| [getintvariable](Tesseract Command getIntVariable) | Get variable. |
+| [getstringvariable](Tesseract Command getStringVariable) | Get variable. |
+| [getoemstring](Tesseract Command getOEMString) | Get last OCR Engine Mode requested. |
+| [gettextdirection](Tesseract Command getTextDirection) | Get text offset and slope. |
+| [getunichar](Tesseract Command getUniChar) | Get string form of the specified unichar. |
+| [getvariableasstring](Tesseract Command getVariableAsString) | Get value of named variable as a string, if it exists. |
+| [getinitlanguagesasstring](Tesseract Command getInitLanguagesAsString) | Returns the languages string used in the last valid initialization. |
+| [getloadedlanguagesasvector](Tesseract Command getLoadedLanguagesVector) | Returns the loaded languages. |
+| [getavailablelanguagesasvector](Tesseract Command getAvailableLanguagesAsVector) | Returns the available languages. |
+| [getutf8text](Tesseract Command getUTF8Text) | Returns recognized text as UTF8. |
+| [gethocrtext](Tesseract Command getHOCRText) | Returns recognized text as HOCR. |
+| [getboxtext](Tesseract Command getBoxText) | Returns recognized text as Boxtext. |
+| [getunlvtext](Tesseract Command getUNLVText) | Returns recognized text as UNLV. |
+| [getpagesegmode](Tesseract Command getPageSegMode) | Return the current page segmentation mode. |
+| [isvalidword](Tesseract Command isValidWord) | Check whether a word is valid according to Tesseract's language model. |
+| [meantextconf](Tesseract Command meanTextConf) | Returns the (average) confidence value between 0 and 100. |
+| [numdawgs](Tesseract Command numDAWGs) | Return the number of dawgs loaded. |
+| [printvariables](Tesseract Command printVariables) | Print Tesseract parameters to the given file. |
+| [processpages](Tesseract Command processPages) | Recognizes all the pages in the named file. |
+| [readconfigfile](Tesseract Command readConfigFile) | Read a "config" file containing a set of param, value pairs. |
+| [readdebugconfigfile](Tesseract Command readDebugConfigFile) | Same as above, but only set debug params from the given config file. |
+| [setpagesegmode](Tesseract Command setPageSegMode) | Set the current page segmentation mode. |
+| [setimage](Tesseract Command setImage) | Provide an image for Tesseract to recognize. |
+| [set\_min\_orientation\_margin](Tesseract Command set_min_orientation_margin) | Set the minimum orientation margin. |
+| [setvariable](Tesseract Command setVariable) | Set the value of an internal parameter. |
+| [setdebugvariable](Tesseract Command setDebugVariable) | Set the value of an internal debug parameter. |
+| [setsourceresolution](Tesseract Command setSourceResolution) | Set the resolution of the source image. |
+| [setrectangle](Tesseract Command setRectangle) | Restrict recognition to a sub-rectangle of the image. |
+| [tesseractrect](Tesseract Command tesseractRect) | Recognize a rectangle from an image. |
