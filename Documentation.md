@@ -31,16 +31,16 @@ Functions available before (and after) Tesseract initalization.
 | [setoutputname](Tesseract Command setOutputName) | Set name of output file. For training purposes. |
 | [version](Tesseract Command Version) | Print version information. |
 
-# TODO: from here on #
-
 ### Init ###
 Initialization functions.
 
 | **Name** | **Description** |
 |:---------|:----------------|
-| [init](DCTinit.md) | Start tesseract. |
-| [initforanalysepage](DCTinitforanalysepage.md) | Init only for page layout analysis. |
-| [initlangmod](DCTinitlangmod.md) | Init only the lang model component of Tesseract. |
+| [init](Tesseract Command init) | Start Tesseract. |
+| [initforanalysepage](Tesseract Command initForAnalysePage) | Init only the lang model component of Tesseract. |
+| [initlangmod](Tesseract Command initLangMod) | Init only the lang model component of Tesseract.  |
+
+# TODO: from here on #
 
 ## Post-Init ##
 Functions available only after Tesseract initalization.
