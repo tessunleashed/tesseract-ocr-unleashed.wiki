@@ -26,7 +26,7 @@ Size (in Bytes) of the image you want to submit in the second step.
 | height | int | Rectangle height. |
 
 ## Expected input ##
-After submitting the setimage command, submission of the image data is expected. The program reads [size](size.md) bytes, so make sure the specified size is correct.
+After submitting the setimage command, submission of the image data is expected. The program reads exactly as many bytes as specified in `size`, so make sure the specified size is correct.
 
 ## Possible return outputs ##
 ### Standard output channel ###
