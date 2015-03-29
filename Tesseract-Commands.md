@@ -14,9 +14,9 @@ Initialization functions.
 
 | **Name** | **Description** |
 |:---------|:----------------|
-| [init](DCTinit.md) | Start Tesseract. |
-| [initforanalysepage](DCTinitforanalysepage.md) | Init only the lang model component of Tesseract. |
-| [initlangmod](DCTinitlangmod.md) | Init only the lang model component of Tesseract.  |
+| [init](Tesseract Command init) | Start Tesseract. |
+| [initforanalysepage](Tesseract Command initForAnalysePage) | Init only the lang model component of Tesseract. |
+| [initlangmod](Tesseract Command initLangMod) | Init only the lang model component of Tesseract.  |
 
 ### Post-Init ###
 Functions available only after Tesseract initalization.
