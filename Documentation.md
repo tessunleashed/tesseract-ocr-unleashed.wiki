@@ -14,10 +14,10 @@ The single starting parameter available at the moment is "-silent" to start in s
 
 | **Name** | **Description** |
 |:---------|:----------------|
-| [help](CCHelp) | Print help text. |
-| [lang](CCLang) | Set init languages. |
-| [path](CCPath) | Set path to tessdata folder. |
-| [quit](CCQuit) | End Tesseract and shut program down. |
+| [help](Control Command Help) | Print help text. |
+| [lang](Control Command Lang) | Set init languages. |
+| [path](Control Command Path) | Set path to tessdata folder. |
+| [quit](Control Command Quit) | End Tesseract and shut program down. |
 
 ## Tesseract Commands ##
 These functions are roughly the same as those provided by the TessBaseAPI.
