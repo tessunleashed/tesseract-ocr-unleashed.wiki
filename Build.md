@@ -22,7 +22,7 @@ Building Tesseract-OCR-unleashed on Windows requires Microsoft Visual Studio 200
 
 Note: The download paths change almost daily so please make sure you check those.
 
-In the [download section](Downloads.md) you can find the Linux dependency build script. The script covers the following steps:
+In the [download section](Downloads) you can find the Linux dependency build script. The script covers the following steps:
   * Download and build for each dependency
   * Copy folders with header files to "include" directory
   * Copy static library files to "lib" directory
