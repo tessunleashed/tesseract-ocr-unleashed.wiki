@@ -1,7 +1,7 @@
 * **[Home](Home)**
 * **[Documentation](Documentation)**
   * [Build](Documentation - Build)
-  * [Dependencies](Documentation - Dependencies)
+  * [Dependencies](Documentation: Dependencies)
   * [Control Commands](Documentation - Control Commands)
   * [Tesseract Commands](Documentation - Tesseract Commands)
   * [Additional Tesseract-like Commands](Documentation - Additional Tesseract-like Commands)
