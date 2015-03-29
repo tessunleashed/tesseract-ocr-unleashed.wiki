@@ -1,4 +1,3 @@
-## Tesseract Commands ##
 These functions are roughly the same as those provided by the TessBaseAPI.
 
 ### Pre-Init ###
