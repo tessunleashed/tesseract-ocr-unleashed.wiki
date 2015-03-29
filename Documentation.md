@@ -58,7 +58,7 @@ Functions available only after Tesseract initalization.
 | [gettextdirection](Tesseract Command getTextDirection) | Get text offset and slope. |
 | [getunichar](Tesseract Command getUniChar) | Get string form of the specified unichar. |
 | [getvariableasstring](Tesseract Command getVariableAsString) | Get value of named variable as a string, if it exists. |
-| [getinitlanguagesasstring](Tesseract Command getInitLanguageString) | Returns the languages string used in the last valid initialization. |
+| [getinitlanguagesasstring](Tesseract Command getInitLanguagesAsString) | Returns the languages string used in the last valid initialization. |
 | [getloadedlanguagesasvector](Tesseract Command getLoadedLanguagesVector) | Returns the loaded languages. |
 | [getavailablelanguagesasvector](Tesseract Command getAvailableLanguagesAsVector) | Returns the available languages. |
 | [getutf8text](Tesseract Command getUTF8Text) | Returns recognized text as UTF8. |
