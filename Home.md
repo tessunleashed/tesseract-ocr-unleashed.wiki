@@ -1,5 +1,3 @@
-# IMPORTANT: The migration of this project to GitHub is still in process, do not expect anything complete right now! #
-
 ## What's this project? ##
 
 This project is an implementation of some of the TessBaseAPI functions for use via command line. In contrary to the classical Tesseract packages it is able to stay active while processing several images and to receive them via the input stream. If you are planning on processing multiple images with tesseract, this project will perform the tesseract operations considerably faster.
