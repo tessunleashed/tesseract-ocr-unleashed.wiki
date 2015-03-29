@@ -1,12 +1,12 @@
-# Executables #
-## Windows ##
+## Executables ##
+### Windows ###
 Use of Windows 7 or higher is recommended.
 
-## Linux ##
+### Linux ###
 GlibC 2.13 or higher is needed.
 
 
-# Own compilation #
+## Own compilation ##
 If you compile all dependencies as well as the provided code yourself, there are no System Requirements other than your preferred compiler.
 Building the required dependencies is another story:
 
