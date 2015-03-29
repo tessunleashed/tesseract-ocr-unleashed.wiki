@@ -1,10 +1,10 @@
 * **[Home](Home)**
 * **[Documentation](Documentation)**
-  * [Build](DocuDependencies)
-  * [Dependencies](DocuDependencies)
-  * [Main Commands](DocuDependencies)
-  * [Tesseract Commands](DocuDependencies)
-  * [Additional Tesseract Commands](DocuDependencies)
+  * [Build](Documentation - Build)
+  * [Dependencies](Documentation - Dependencies)
+  * [Control Commands](Documentation - Control Commands)
+  * [Tesseract Commands](Documentation - Tesseract Commands)
+  * [Additional Tesseract-like Commands](Documentation - Additional Tesseract-like Commands)
 * **[Downloads](Downloads)**
 * **[License](License)**
 * **[FAQ](FAQ)**
