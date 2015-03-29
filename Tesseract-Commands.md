@@ -3,14 +3,16 @@ These functions are roughly the same as those provided by the TessBaseAPI.
 
 ### Pre-Init ###
 Functions available before (and after) Tesseract initalization.
+
 | **Name** | **Description** |
 |:---------|:----------------|
-| [setinputname](DCTsetinputname.md) | Set name of input file. For training purposes. |
-| [setoutputname](DCTsetoutputname.md) | Set name of output file. For training purposes. |
-| [version](DCTversion.md) | Print version information. |
+| [setinputname](Tesseract Command setInputName) | Set name of input file. For training purposes. |
+| [setoutputname](Tesseract Command setOutputName) | Set name of output file. For training purposes. |
+| [version](Tesseract Command Version) | Print version information. |
 
 ### Init ###
 Initialization functions.
+
 | **Name** | **Description** |
 |:---------|:----------------|
 | [init](DCTinit.md) | Start Tesseract. |
@@ -19,6 +21,7 @@ Initialization functions.
 
 ### Post-Init ###
 Functions available only after Tesseract initalization.
+
 | **Name** | **Description** |
 |:---------|:----------------|
 | [adapttowordstr](DCTadapttowordstr.md) | Applies the given word to the adaptive classifier if possible. |
