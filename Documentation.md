@@ -10,15 +10,16 @@ The single starting parameter available at the moment is "-silent" to start in s
 ./tesseract-ocr-unleashed -silent
 ```
 
-## Control Functions ##
+## Control Commands ##
+
 | **Name** | **Description** |
 |:---------|:----------------|
-| [help](DChelp.md) | Print help text. |
-| [lang](DClang.md) | Set init languages. |
-| [path](DCpath.md) | Set path to tessdata folder. |
-| [quit](DCquit.md) | End Tesseract and shut program down. |
+| [help](CCHelp) | Print help text. |
+| [lang](CCLang) | Set init languages. |
+| [path](CCPath) | Set path to tessdata folder. |
+| [quit](CCQuit) | End Tesseract and shut program down. |
 
-## Tesseract Functions ##
+## Tesseract Commands ##
 These functions are roughly the same as those provided by the TessBaseAPI.
 
 ### Pre-Init ###
@@ -81,7 +82,7 @@ Functions available only after Tesseract initalization.
 | [setrectangle](DCTsetrectangle.md) | Restrict recognition to a sub-rectangle of the image. |
 | [tesseractrect](DCTtesseractrect.md) | Recognize a rectangle from an image. |
 
-## Own Tesseract calls ##
+## Additional Tesseract-like Commands ##
 | **Name** | **Description** |
 |:---------|:----------------|
 | [gethtmltext](DCTOgethtmltext.md) | Returns HOCR text with added `<html>` and `<body>` tags. |
