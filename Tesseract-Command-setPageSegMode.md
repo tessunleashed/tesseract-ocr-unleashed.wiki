@@ -1,6 +1,6 @@
 ## Description ##
 
-Set the current page segmentation mode. Defaults to PSM\_SINGLE\_BLOCK. The mode is stored as an IntParam so it can also be modified by [ReadConfigFile](DCTreadconfigfile.md) or [SetVariable](DCTsetvariable.md)("tessedit\_pageseg\_mode", mode as string).
+Set the current page segmentation mode. Defaults to PSM\_SINGLE\_BLOCK. The mode is stored as an IntParam so it can also be modified by [ReadConfigFile](Tesseract Command readConfigFile) or [SetVariable](Tesseract Command setVariable)("tessedit\_pageseg\_mode", mode as string).
 
 ## Synopsis ##
 
