@@ -72,7 +72,7 @@ Functions available only after Tesseract initalization.
 | [printvariables](Tesseract Command printVariables) | Print Tesseract parameters to the given file. |
 | [processpages](Tesseract Command processPages) | Recognizes all the pages in the named file. |
 | [readconfigfile](Tesseract Command readConfigFile) | Read a "config" file containing a set of param, value pairs. |
-| [readdebugconfigfile](Tesseract Command readDebufConfigFile) | Same as above, but only set debug params from the given config file. |
+| [readdebugconfigfile](Tesseract Command readDebugConfigFile) | Same as above, but only set debug params from the given config file. |
 | [setpagesegmode](Tesseract Command setPageSegMode) | Set the current page segmentation mode. |
 | [setimage](Tesseract Command setImage) | Provide an image for Tesseract to recognize. |
 | [set\_min\_orientation\_margin](Tesseract Command set_min_orientation_margin) | Set the minimum orientation margin. |
