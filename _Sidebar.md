@@ -8,4 +8,4 @@
 * **[Downloads](Downloads)**
 * **[License](License)**
 * **[FAQ](FAQ)**
-* **[System Requirements](Downloads)**
+* **[System Requirements](System Requirements)**
