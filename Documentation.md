@@ -40,8 +40,6 @@ Initialization functions.
 | [initforanalysepage](Tesseract Command initForAnalysePage) | Init only the lang model component of Tesseract. |
 | [initlangmod](Tesseract Command initLangMod) | Init only the lang model component of Tesseract.  |
 
-# TODO: from here on #
-
 ## Post-Init ##
 Functions available only after Tesseract initalization.
 
