@@ -1,13 +1,5 @@
 ## Description ##
-Calls [GetHOCRText](DCTgethocrtext.md) to make a HTML-formatted string with hOCR markup from the internal data structures and adds 
-
-&lt;html&gt;
-
- and 
-
-&lt;body&gt;
-
- tags. page\_number is 0-based but will appear in the output as 1-based.
+Calls [GetHOCRText](DCTgethocrtext.md) to make a HTML-formatted string with hOCR markup from the internal data structures and adds &lt;html&gt; and &lt;body&gt; tags. page\_number is 0-based but will appear in the output as 1-based.
 
 
 ## Synopsis ##
