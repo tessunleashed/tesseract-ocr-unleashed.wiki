@@ -14,6 +14,7 @@ setpagesegmode [pagesegmode]
 
 Your desired page segmentation mode.
 Currently implemented:
+
 | ` PSM_OSD_ONLY ` | Orientation and script detection only. |
 |:-----------------|:---------------------------------------|
 | ` PSM_AUTO_OSD ` | Automatic page segmentation with orientation and script detection. (OSD)|
